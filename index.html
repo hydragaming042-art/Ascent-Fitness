@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Ascend Fitness</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="container">
+            <header>
+                <h1 id="title">Ascend Fitness</h1>
+                <p id="subtitle">Your Personal AI Fitness Coach</p>
+            </header>
+
+            <main>
+                <section>
+                    <h2>Create your Fitness Plan</h2>
+                    <form id="FitnessForm">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" placeholder ="Enter your name">
+
+                        <label for="age">Age</label>
+                        <input type="number" id="age" placeholder ="Enter your age">
+
+                        <label for="weight">Weight (kg)</label>
+                        <input type="number" id="weight" placeholder ="Enter your weight">
+
+                        <label for="height">Height (cm)</label>
+                        <input type="number" id="height" placeholder="Enter your height">
+
+                        <label for="goal">Fitness Goal</label>
+
+                        <select id="goal">
+                            <option value="">Select your goal</option>
+                            <option value="weight-loss">Weight Loss</option>
+                            <option value="muscle-gain">Muscle Gain</option>
+                            <option value="general-fitness">General Fitness</option>
+                        </select>
+
+                        <button type="submit" id="generateBtn">Generate Plan </button>
+
+                        
+                    </form>
+                    <div id="result"></div>
+                </section>
+            </main>
+        </div> 
+    <script src="script.js"></script>  
+    </body>
+</html>
